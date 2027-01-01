@@ -11,9 +11,10 @@ piano-server/data/
 *.log
 *.jsonl
 
-# 仅本地保留的内部文档（含部署与运维信息）
+# 仅本地保留的内部文档与凭据（含部署运维信息 / 访问令牌）
 钢琴助手-可行性分析与开发计划.md
 AIUI智能体开发助手-内置提示词.md
+personalToken
 
 # 系统与编辑器
 .DS_Store
