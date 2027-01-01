@@ -1,0 +1,12 @@
+{
+  "name": "piano-assistant",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "poc:offline": "node ../tools/poc-offline.mjs",
+    "convert-midi": "node ../tools/convert-midi.mjs",
+    "aix:check": "aix check .",
+    "aix:pack": "aix pack . -o ../dist/piano-assistant.aix"
+  }
+}

@@ -1,0 +1,17 @@
+[Unit]
+Description=Piano Assistant API
+After=network.target
+
+[Service]
+Type=simple
+User=root
+WorkingDirectory=/var/www/piano-assistant
+ExecStart=/usr/local/lighthouse/softwares/nodejs/node-v22.12.0-linux-x64/bin/node /var/www/piano-assistant/server.js
+Restart=always
+RestartSec=3
+Environment=NODE_ENV=production
+StandardOutput=journal
+StandardError=journal
+
+[Install]
+WantedBy=multi-user.target

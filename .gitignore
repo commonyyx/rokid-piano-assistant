@@ -1,0 +1,23 @@
+# 本地构建产物与调试资源
+dist/
+.screenshots/
+mids/
+piano-assistant/.aix/
+*.aix
+
+# 依赖与运行时数据
+node_modules/
+piano-server/data/
+*.log
+*.jsonl
+
+# 仅本地保留的内部文档（含部署与运维信息）
+钢琴助手-可行性分析与开发计划.md
+AIUI智能体开发助手-内置提示词.md
+
+# 系统与编辑器
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+.trae/

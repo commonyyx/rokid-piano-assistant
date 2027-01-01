@@ -1,0 +1,15 @@
+{
+  "pages": [
+    "pages/home/index",
+    "pages/songs/index",
+    "pages/search/index",
+    "pages/settings/index",
+    "pages/practice/index",
+    "pages/calibrate/index",
+    "pages/login/index"
+  ],
+  "window": {
+    "navigationBarTitleText": "钢琴助手"
+  },
+  "permissions": ["RECORD_AUDIO", "CAMERA", "INTERNET"]
+}
